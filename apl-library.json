@@ -1,0 +1,20 @@
+{
+  "name": "tfrecord",
+  "package": "tfrecord",
+  "version": "1.0.0",
+  "title": "مكتبة tfrecord — مكتبة tfrecord للغة APL للغة APL",
+  "description": "مكتبة tfrecord للغة APL. كلمات عربية للغة APL تلف حزمة tfrecord.",
+  "entry": "tfrecord_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tfrecord"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tfrecord"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tfrecord"
+}
