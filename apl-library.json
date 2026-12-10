@@ -3,7 +3,7 @@
  "package": "tfrecord",
  "version": "1.0.0",
  "title": "مكتبة tfrecord للغة APL",
- "description": "مكتبة tfrecord للغة APL. كلمات عربية للغة APL تلف حزمة tfrecord.",
+ "description": "قراءة ملفات TFRecord وتحميلها بأسماء عربية: الأمثلة والمجموعات.",
  "entry": "tfrecord_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
